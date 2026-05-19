@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 13, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/Srilatha/edtech-landing-page/app/favicon.ico.mjs%20%28structured%20image%20object%29"],"sourcesContent":["import src from \"IMAGE\";\nexport default { src, width: 256, height: 256 }\n"],"names":["src","width","height"],"mappings":";;;;AAAA;;uCACe;IAAEA,KAAAA,gKAAG;IAAEC,OAAO;IAAKC,QAAQ;AAAI"}},
+    {"offset": {"line": 28, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/Srilatha/edtech-landing-page/components/Navbar.tsx"],"sourcesContent":["export default function Navbar() {\r\n  return (\r\n    <nav className=\"bg-slate-800 text-white p-5 flex justify-between items-center\">\r\n\r\n      <h1 className=\"text-2xl font-bold\">\r\n        EduAI\r\n      </h1>\r\n\r\n      <ul className=\"flex gap-6\">\r\n        <li>Home</li>\r\n        <li>Courses</li>\r\n        <li>About</li>\r\n        <li>Contact</li>\r\n      </ul>\r\n\r\n      <button className=\"bg-blue-500 px-4 py-2 rounded-lg\">\r\n        Join Now\r\n      </button>\r\n\r\n    </nav>\r\n  );\r\n}"],"names":["Navbar","className"],"mappings":";;;;;;AAAe,SAASA;IACtB,qBACE,2QAAC;QAAIC,WAAU;;0BAEb,2QAAC;gBAAGA,WAAU;0BAAqB;;;;;;0BAInC,2QAAC;gBAAGA,WAAU;;kCACZ,2QAAC;kCAAG;;;;;;kCACJ,2QAAC;kCAAG;;;;;;kCACJ,2QAAC;kCAAG;;;;;;kCACJ,2QAAC;kCAAG;;;;;;;;;;;;0BAGN,2QAAC;gBAAOA,WAAU;0BAAmC;;;;;;;;;;;;AAM3D"}}]
+}

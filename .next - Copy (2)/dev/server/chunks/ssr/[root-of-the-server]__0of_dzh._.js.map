@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 13, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/Srilatha/edtech-landing-page/app/favicon.ico.mjs%20%28structured%20image%20object%29"],"sourcesContent":["import src from \"IMAGE\";\nexport default { src, width: 256, height: 256 }\n"],"names":["src","width","height"],"mappings":";;;;AAAA;;uCACe;IAAEA,KAAAA,gKAAG;IAAEC,OAAO;IAAKC,QAAQ;AAAI"}},
+    {"offset": {"line": 28, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/Srilatha/edtech-landing-page/app/page.tsx"],"sourcesContent":["import Navbar from \"@/components/Navbar\";\n\nexport default function Home() {\n  return (\n    <div className=\"bg-slate-900 min-h-screen\">\n\n      <Navbar />\n\n      <div className=\"text-white flex flex-col items-center justify-center mt-32\">\n\n        <h1 className=\"text-5xl font-bold mb-6\">\n          Welcome to EduAI\n        </h1>\n\n        <p className=\"text-gray-300 text-lg mb-6\">\n          Learn Full Stack Development, Data Science and AI.\n        </p>\n\n        <button className=\"bg-blue-500 px-6 py-3 rounded-xl hover:bg-blue-600 transition-all\">\n          Get Started\n        </button>\n\n      </div>\n\n    </div>\n  );\n}"],"names":["Home","className","Navbar"],"mappings":";;;;;;;;;;;;AAEe,SAASA;IACtB,qBACE,2QAAC;QAAIC,WAAU;;0BAEb,2QAACC;;;;;0BAED,2QAAC;gBAAID,WAAU;;kCAEb,2QAAC;wBAAGA,WAAU;kCAA0B;;;;;;kCAIxC,2QAAC;wBAAEA,WAAU;kCAA6B;;;;;;kCAI1C,2QAAC;wBAAOA,WAAU;kCAAoE;;;;;;;;;;;;;;;;;;AAQ9F"}}]
+}
